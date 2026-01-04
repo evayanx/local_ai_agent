@@ -205,3 +205,33 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+
+
+# 忽略虚拟环境
+venv/
+env/
+.venv/
+
+# 忽略 Python 编译缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# 忽略向量数据库
+data/chroma_db/
+
+# 忽略日志和临时文件
+*.log
+.DS_Store
+Thumbs.db
+
+# 忽略大型依赖包目录（Windows）
+Lib/
+Scripts/
+*.dll
+*.so
+*.dylib
+*.lib
+*.pyd
